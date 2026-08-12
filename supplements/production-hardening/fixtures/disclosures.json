@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "generatedAt": "2026-08-10T00:00:00Z",
+    "notice": "All companies are fictional."
+  },
+  "items": [
+    {
+      "id": "D-001",
+      "corpCode": "F0000001",
+      "stockCode": "100001",
+      "corpName": "한빛클라우드",
+      "reportName": "반기보고서",
+      "type": "periodic",
+      "status": "filed",
+      "eventDate": "2026-08-03",
+      "filedAt": "2026-08-03T09:15:00+09:00",
+      "source": "fixture",
+      "sourceUrl": "https://example.invalid/disclosures/D-001",
+      "fetchedAt": "2026-08-10T00:00:00Z"
+    },
+    {
+      "id": "D-002",
+      "corpCode": "F0000002",
+      "stockCode": "100002",
+      "corpName": "새롬모빌리티",
+      "reportName": "주요사항보고서",
+      "type": "material",
+      "status": "filed",
+      "eventDate": "2026-08-06",
+      "filedAt": "2026-08-06T14:40:00+09:00",
+      "source": "fixture",
+      "sourceUrl": "https://example.invalid/disclosures/D-002",
+      "fetchedAt": "2026-08-10T00:00:00Z"
+    },
+    {
+      "id": "D-003",
+      "corpCode": "F0000003",
+      "stockCode": "100003",
+      "corpName": "다온콘텐츠",
+      "reportName": "분기보고서 제출 예상",
+      "type": "periodic",
+      "status": "expected",
+      "eventDate": "2026-08-14",
+      "filedAt": null,
+      "source": "rule-fixture",
+      "sourceUrl": null,
+      "fetchedAt": "2026-08-10T00:00:00Z"
+    },
+    {
+      "id": "D-004",
+      "corpCode": "F0000001",
+      "stockCode": "100001",
+      "corpName": "한빛클라우드",
+      "reportName": "[기재정정] 반기보고서",
+      "type": "periodic",
+      "status": "filed",
+      "eventDate": "2026-08-07",
+      "filedAt": "2026-08-07T16:05:00+09:00",
+      "source": "fixture",
+      "sourceUrl": "https://example.invalid/disclosures/D-004",
+      "fetchedAt": "2026-08-10T00:00:00Z"
+    }
+  ]
+}

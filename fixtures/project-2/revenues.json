@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "notice": "모든 매출 수치는 교육용 합성 데이터"
+  },
+  "items": [
+    {
+      "company_id": "C-001",
+      "period": "2025",
+      "metric": "revenue",
+      "amount": 18200000000,
+      "currency": "KRW",
+      "source_type": "official",
+      "source_name": "감사보고서(합성)",
+      "source_url": "https://example.invalid/audit/C-001",
+      "researched_at": "2026-08-10T10:00:00+09:00"
+    },
+    {
+      "company_id": "C-002",
+      "period": "2025",
+      "metric": "revenue",
+      "amount": 45600000000,
+      "currency": "KRW",
+      "source_type": "official",
+      "source_name": "감사보고서(합성)",
+      "source_url": "https://example.invalid/audit/C-002",
+      "researched_at": "2026-08-10T10:05:00+09:00"
+    },
+    {
+      "company_id": "C-003",
+      "period": "2025",
+      "metric": "revenue",
+      "amount": 18200000000,
+      "currency": "KRW",
+      "source_type": "estimate",
+      "source_name": "업계 추정(합성)",
+      "source_url": "https://example.invalid/est/C-003",
+      "researched_at": "2026-08-10T10:10:00+09:00"
+    },
+    {
+      "company_id": "C-002",
+      "period": "2025",
+      "metric": "gross_transaction_value",
+      "amount": 210000000000,
+      "currency": "KRW",
+      "source_type": "official",
+      "source_name": "보도자료(합성)",
+      "source_url": "https://example.invalid/pr/C-002",
+      "researched_at": "2026-08-10T10:15:00+09:00"
+    },
+    {
+      "company_id": "C-004",
+      "period": "2025",
+      "metric": "revenue",
+      "amount": null,
+      "currency": "KRW",
+      "source_type": "official",
+      "source_name": "not_found",
+      "source_url": null,
+      "researched_at": "2026-08-10T10:20:00+09:00"
+    }
+  ]
+}

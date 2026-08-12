@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "generatedAt": "2026-08-10T09:05:00+09:00",
+    "defaultRegion": "KR-11",
+    "notice": "All products, sellers, offers, and links are fictional."
+  },
+  "sellers": [
+    {
+      "sellerId": "seller-a",
+      "name": "가상몰A",
+      "sourceType": "mock_api"
+    },
+    {
+      "sellerId": "seller-b",
+      "name": "가상몰B",
+      "sourceType": "mock_feed"
+    },
+    {
+      "sellerId": "seller-c",
+      "name": "가상몰C",
+      "sourceType": "mock_api"
+    }
+  ],
+  "products": [
+    {
+      "productId": "P-100",
+      "name": "오로라 무선 키보드",
+      "brand": "오로라랩",
+      "variants": [
+        {
+          "variantId": "V-100-BLK",
+          "variantKey": "aurora-keyboard|kr|black|new",
+          "attributes": {
+            "layout": "KR",
+            "color": "black",
+            "condition": "new"
+          },
+          "offers": [
+            {
+              "offerId": "O-A-100-BLK",
+              "sellerId": "seller-a",
+              "sourceOfferId": "A-KB-BLK",
+              "basePriceMinor": 49000,
+              "shippingFeeMinor": 0,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [
+                {
+                  "type": "coupon",
+                  "amountMinor": 2000,
+                  "label": "다운로드 쿠폰",
+                  "requiresOptIn": true
+                }
+              ],
+              "comparableTotalMinor": 49000,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:00:00+09:00",
+              "fetchedAt": "2026-08-10T09:00:02+09:00",
+              "sourceUrl": "https://example.invalid/store-a/O-A-100-BLK",
+              "adapterVersion": "fixture-v1"
+            },
+            {
+              "offerId": "O-B-100-BLK",
+              "sellerId": "seller-b",
+              "sourceOfferId": "B-KB-BLK",
+              "basePriceMinor": 45500,
+              "shippingFeeMinor": 3000,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [],
+              "comparableTotalMinor": 48500,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:01:00+09:00",
+              "fetchedAt": "2026-08-10T09:01:03+09:00",
+              "sourceUrl": "https://example.invalid/store-b/O-B-100-BLK",
+              "adapterVersion": "fixture-v1"
+            },
+            {
+              "offerId": "O-C-100-BLK",
+              "sellerId": "seller-c",
+              "sourceOfferId": "C-KB-BLK",
+              "basePriceMinor": 43000,
+              "shippingFeeMinor": 0,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [],
+              "comparableTotalMinor": 43000,
+              "currency": "KRW",
+              "stockStatus": "out_of_stock",
+              "observedAt": "2026-08-10T09:02:00+09:00",
+              "fetchedAt": "2026-08-10T09:02:01+09:00",
+              "sourceUrl": "https://example.invalid/store-c/O-C-100-BLK",
+              "adapterVersion": "fixture-v1"
+            }
+          ]
+        },
+        {
+          "variantId": "V-100-WHT",
+          "variantKey": "aurora-keyboard|kr|white|new",
+          "attributes": {
+            "layout": "KR",
+            "color": "white",
+            "condition": "new"
+          },
+          "offers": [
+            {
+              "offerId": "O-A-100-WHT",
+              "sellerId": "seller-a",
+              "sourceOfferId": "A-KB-WHT",
+              "basePriceMinor": 51000,
+              "shippingFeeMinor": 0,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [],
+              "comparableTotalMinor": 51000,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:00:00+09:00",
+              "fetchedAt": "2026-08-10T09:00:02+09:00",
+              "sourceUrl": "https://example.invalid/store-a/O-A-100-WHT",
+              "adapterVersion": "fixture-v1"
+            },
+            {
+              "offerId": "O-B-100-WHT",
+              "sellerId": "seller-b",
+              "sourceOfferId": "B-KB-WHT",
+              "basePriceMinor": 49500,
+              "shippingFeeMinor": 3000,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [],
+              "comparableTotalMinor": 52500,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:01:00+09:00",
+              "fetchedAt": "2026-08-10T09:01:03+09:00",
+              "sourceUrl": "https://example.invalid/store-b/O-B-100-WHT",
+              "adapterVersion": "fixture-v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productId": "P-200",
+      "name": "루멘 USB-C 허브",
+      "brand": "루멘웍스",
+      "variants": [
+        {
+          "variantId": "V-200-8P",
+          "variantKey": "lumen-usbc-hub|8port|gray|new",
+          "attributes": {
+            "ports": 8,
+            "color": "gray",
+            "condition": "new"
+          },
+          "offers": [
+            {
+              "offerId": "O-A-200-8P",
+              "sellerId": "seller-a",
+              "sourceOfferId": "A-HUB-8P",
+              "basePriceMinor": 31900,
+              "shippingFeeMinor": 0,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [],
+              "comparableTotalMinor": 31900,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:00:00+09:00",
+              "fetchedAt": "2026-08-10T09:00:02+09:00",
+              "sourceUrl": "https://example.invalid/store-a/O-A-200-8P",
+              "adapterVersion": "fixture-v1"
+            },
+            {
+              "offerId": "O-B-200-8P",
+              "sellerId": "seller-b",
+              "sourceOfferId": "B-HUB-8P",
+              "basePriceMinor": 29900,
+              "shippingFeeMinor": 2500,
+              "unavoidableFeeMinor": 0,
+              "conditionalDiscounts": [
+                {
+                  "type": "coupon",
+                  "amountMinor": 1000,
+                  "label": "앱 전용 쿠폰",
+                  "requiresOptIn": true
+                }
+              ],
+              "comparableTotalMinor": 32400,
+              "currency": "KRW",
+              "stockStatus": "in_stock",
+              "observedAt": "2026-08-10T09:01:00+09:00",
+              "fetchedAt": "2026-08-10T09:01:03+09:00",
+              "sourceUrl": "https://example.invalid/store-b/O-B-200-8P",
+              "adapterVersion": "fixture-v1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

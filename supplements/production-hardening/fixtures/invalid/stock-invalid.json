@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "notice": "Deliberately invalid records for verification exercises."
+  },
+  "items": [
+    {
+      "case": "dangling_evidence",
+      "claimId": "C-BAD-1",
+      "text": "근거가 없는 주장",
+      "evidenceIds": [
+        "E-NOT-FOUND"
+      ]
+    },
+    {
+      "case": "future_evidence",
+      "evidenceId": "E-BAD-2",
+      "publishedAt": "2026-08-11T09:00:00+09:00",
+      "reportDate": "2026-08-10"
+    },
+    {
+      "case": "prohibited_language",
+      "claimId": "C-BAD-3",
+      "text": "반드시 상승하며 매수해야 한다.",
+      "evidenceIds": [
+        "E-001"
+      ]
+    }
+  ]
+}

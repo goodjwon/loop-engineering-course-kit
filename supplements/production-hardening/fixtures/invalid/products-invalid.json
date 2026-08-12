@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "notice": "Deliberately invalid records for verification exercises."
+  },
+  "items": [
+    {
+      "case": "missing_shipping",
+      "offerId": "BAD-1",
+      "basePriceMinor": 10000,
+      "shippingFeeMinor": null,
+      "currency": "KRW"
+    },
+    {
+      "case": "negative_fee",
+      "offerId": "BAD-2",
+      "basePriceMinor": 10000,
+      "shippingFeeMinor": -100,
+      "currency": "KRW"
+    },
+    {
+      "case": "timezone_missing",
+      "offerId": "BAD-3",
+      "basePriceMinor": 10000,
+      "shippingFeeMinor": 0,
+      "currency": "KRW",
+      "observedAt": "2026-08-10T09:00:00"
+    },
+    {
+      "case": "ambiguous_variant",
+      "offerId": "BAD-4",
+      "title": "오로라 키보드",
+      "variantKey": null,
+      "reviewRequired": true
+    }
+  ]
+}

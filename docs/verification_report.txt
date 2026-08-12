@@ -1,0 +1,68 @@
+LOOP ENGINEERING COURSE KIT VERIFICATION REPORT
+================================================
+
+Generated: 2026-08-12 (Asia/Seoul)
+Package: loop-engineering-course-kit-revised-2026-08-12
+Overall status: PASS
+
+1. Curriculum source-of-truth checks
+------------------------------------
+PASS - source_curriculum.json contains 47 sequential items.
+PASS - course_manifest.json matches source curriculum for number, section, exact title, duration, event flag, and removal flag.
+PASS - timed lessons: 46.
+PASS - exact timed total: 10:37:49 (38,269 seconds).
+PASS - lesson 47 duration is null.
+PASS - lesson 47 is event_only=true and remove_when_closed=true.
+PASS - section totals match the detailed lesson durations.
+
+2. Core content checks
+----------------------
+PASS - lecture scripts: 47.
+PASS - required headings and at least three Verification Gate checks exist in every lecture script.
+PASS - lessons 15-46 contain the project-specific curriculum keywords and flows.
+PASS - lecture map contains 47 exact source-aligned rows.
+PASS - core Markdown relative links resolve.
+PASS - obsolete fabricated totals and a fabricated lesson-47 duration are absent from core documents.
+
+3. Agent and prompt checks
+--------------------------
+PASS - common Agent templates: 5.
+PASS - project-specific Agent templates: 13.
+PASS - total Agent TOML files: 18.
+PASS - all Agent TOML files parse and contain name, description, and developer_instructions.
+PASS - obsolete core prompt alias project-2-revenue-dashboard.md was removed; the original advanced prompt remains only in supplements.
+
+4. Fixture and data checks
+--------------------------
+PASS - JSON fixtures: 11.
+PASS - CSV fixtures: 1.
+PASS - HTML fixtures: 13.
+PASS - project-3 top30-sample.csv contains exactly 30 rows sorted by change_percent descending and includes trading_value_krw.
+PASS - project-4 observations cover oliveyoung, marketkurly, gmarket, and elevenst.
+PASS - final_price equals sale_price + shipping_fee + mandatory_fee for successful observations.
+PASS - Gmarket and 11st success and failure/regression HTML fixtures are present.
+
+5. Executed script checks
+-------------------------
+PASS - python scripts/validate-course-kit.py
+PASS - starter-repo/scripts/verify_data.py
+PASS - scripts/verify.sh
+PASS - bash -n on all core shell scripts
+PASS - Python bytecode compilation for all core Python scripts
+PASS - scripts/check-env.sh --stage base
+PASS - scripts/bootstrap-lab.sh <temporary-path> 1
+PASS - generated starter repository uses the main branch and passes its initial verification.
+
+6. Platform-specific limitation
+-------------------------------
+NOT EXECUTED - PowerShell scripts could not be run because pwsh is not installed in the Linux build environment.
+The PowerShell files were retained as paired equivalents of the tested shell workflows. Run scripts/check-env.ps1 -Stage base and scripts/verify.ps1 on a Windows recording machine before filming the Windows-specific lessons.
+
+7. Final package facts
+----------------------
+Source version: 2026-08-12-canonical-1
+Manifest version: 2026-08-12-canonical-1
+Published/last updated curriculum date: 2026-08-10 / 2026-08-10
+Platform display duration: 10시간 37분
+Exact timed duration: 10:37:49
+Production-hardening material: preserved under supplements/production-hardening

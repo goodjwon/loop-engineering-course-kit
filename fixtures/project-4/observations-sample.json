@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "trade_date": "2026-08-10",
+    "notice": "모든 판매처·상품·가격은 교육용 합성 데이터"
+  },
+  "observations": [
+    {
+      "retailer": "oliveyoung",
+      "seller_name": "올리브영(합성)",
+      "product_url": "https://example.invalid/oliveyoung/vitac-1000-60t",
+      "variant_key": "vitac-1000-60t",
+      "product_name": "비타C 1000 60정",
+      "list_price": 14900,
+      "sale_price": 12900,
+      "shipping_fee": 2500,
+      "mandatory_fee": 0,
+      "final_price": 15400,
+      "conditional_benefits": [],
+      "stock_status": "in_stock",
+      "observed_at": "2026-08-10T09:00:00+09:00",
+      "collection_status": "success",
+      "error_code": null
+    },
+    {
+      "retailer": "marketkurly",
+      "seller_name": "마켓컬리(합성)",
+      "product_url": "https://example.invalid/marketkurly/vitac-1000-60t",
+      "variant_key": "vitac-1000-60t",
+      "product_name": "비타C 1000 60정",
+      "list_price": 14500,
+      "sale_price": 12500,
+      "shipping_fee": 3000,
+      "mandatory_fee": 0,
+      "final_price": 15500,
+      "conditional_benefits": [
+        {
+          "type": "free_shipping_over",
+          "threshold": 40000
+        }
+      ],
+      "stock_status": "in_stock",
+      "observed_at": "2026-08-10T09:00:00+09:00",
+      "collection_status": "success",
+      "error_code": null
+    },
+    {
+      "retailer": "gmarket",
+      "seller_name": "G마켓 판매자A(합성)",
+      "product_url": "https://example.invalid/gmarket/vitac-1000-60t",
+      "variant_key": "vitac-1000-60t",
+      "product_name": "비타C 1000 60정",
+      "list_price": 13900,
+      "sale_price": 11900,
+      "shipping_fee": 2500,
+      "mandatory_fee": 0,
+      "final_price": 14400,
+      "conditional_benefits": [],
+      "stock_status": "in_stock",
+      "observed_at": "2026-08-10T09:00:00+09:00",
+      "collection_status": "success",
+      "error_code": null
+    },
+    {
+      "retailer": "gmarket",
+      "seller_name": "G마켓 판매자B(합성)",
+      "product_url": "https://example.invalid/gmarket/vitac-1000-60t",
+      "variant_key": "vitac-1000-60t",
+      "product_name": "비타C 1000 60정",
+      "list_price": 12900,
+      "sale_price": 10900,
+      "shipping_fee": 2500,
+      "mandatory_fee": 0,
+      "final_price": 13400,
+      "conditional_benefits": [],
+      "stock_status": "out_of_stock",
+      "observed_at": "2026-08-10T09:00:00+09:00",
+      "collection_status": "success",
+      "error_code": null
+    },
+    {
+      "retailer": "elevenst",
+      "seller_name": "11번가 판매자C(합성)",
+      "product_url": "https://example.invalid/elevenst/vitac-1000-60t",
+      "variant_key": "vitac-1000-60t",
+      "product_name": "비타C 1000 60정",
+      "list_price": 14000,
+      "sale_price": 12000,
+      "shipping_fee": 2500,
+      "mandatory_fee": 0,
+      "final_price": 14500,
+      "conditional_benefits": [
+        {
+          "type": "card_discount",
+          "amount": 1000,
+          "condition": "특정 카드 결제"
+        }
+      ],
+      "stock_status": "in_stock",
+      "observed_at": "2026-08-10T09:00:00+09:00",
+      "collection_status": "success",
+      "error_code": null
+    }
+  ]
+}

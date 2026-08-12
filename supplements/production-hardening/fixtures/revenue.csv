@@ -1,0 +1,10 @@
+﻿period,service_id,service_name,segment,gross_revenue,net_revenue,currency,source
+2026-05,svc-alpha,알파박스,commerce,125000000,111000000,KRW,fixture
+2026-05,svc-beta,베타플레이,content,98000000,87000000,KRW,fixture
+2026-05,svc-gamma,감마웍스,productivity,98000000,79000000,KRW,fixture
+2026-06,svc-alpha,알파박스,commerce,132000000,116000000,KRW,fixture
+2026-06,svc-beta,베타플레이,content,102000000,91000000,KRW,fixture
+2026-06,svc-gamma,감마웍스,productivity,105000000,84000000,KRW,fixture
+2026-07,svc-alpha,알파박스,commerce,128000000,114000000,KRW,fixture
+2026-07,svc-beta,베타플레이,content,118000000,104000000,KRW,fixture
+2026-07,svc-gamma,감마웍스,productivity,118000000,96000000,KRW,fixture

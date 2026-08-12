@@ -1,0 +1,5 @@
+period,service_id,service_name,segment,gross_revenue,net_revenue,currency,source
+2026-13,svc-bad,오류서비스,commerce,1000,900,KRW,fixture
+2026-07,svc-negative,음수서비스,content,-100,50,KRW,fixture
+2026-07,,식별자없음,content,500,400,KRW,fixture
+2026-07,svc-currency,통화오류,content,500,400,UNKNOWN,fixture

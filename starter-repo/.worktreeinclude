@@ -1,0 +1,4 @@
+# Copy only ignored local setup files needed in a Codex-managed worktree.
+# Never list tracked docs or fixtures here.
+.env
+.env.local

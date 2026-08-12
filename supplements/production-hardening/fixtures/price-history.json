@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "notice": "All observations are fictional."
+  },
+  "variantId": "V-100-BLK",
+  "observations": [
+    {
+      "offerId": "O-A-100-BLK",
+      "sellerId": "seller-a",
+      "comparableTotalMinor": 52000,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-08T09:00:00+09:00"
+    },
+    {
+      "offerId": "O-B-100-BLK",
+      "sellerId": "seller-b",
+      "comparableTotalMinor": 50500,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-08T09:01:00+09:00"
+    },
+    {
+      "offerId": "O-A-100-BLK",
+      "sellerId": "seller-a",
+      "comparableTotalMinor": 50000,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-09T09:00:00+09:00"
+    },
+    {
+      "offerId": "O-B-100-BLK",
+      "sellerId": "seller-b",
+      "comparableTotalMinor": 49500,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-09T09:01:00+09:00"
+    },
+    {
+      "offerId": "O-A-100-BLK",
+      "sellerId": "seller-a",
+      "comparableTotalMinor": 49000,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-10T09:00:00+09:00"
+    },
+    {
+      "offerId": "O-B-100-BLK",
+      "sellerId": "seller-b",
+      "comparableTotalMinor": 48500,
+      "currency": "KRW",
+      "stockStatus": "in_stock",
+      "observedAt": "2026-08-10T09:01:00+09:00"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿feed_time,offer_code,name,model_code,option_1,option_2,sale_price,shipping,currency,inventory,coupon,landing_url
+2026-08-10T09:01:00+09:00,B-KB-BLK,오로라 키보드,AUR-KB,KR,black,45500,3000,KRW,18,0,https://example.invalid/store-b/O-B-100-BLK
+2026-08-10T09:01:00+09:00,B-KB-WHT,오로라 키보드,AUR-KB,KR,white,49500,3000,KRW,7,0,https://example.invalid/store-b/O-B-100-WHT
+2026-08-10T09:01:00+09:00,B-HUB-8P,루멘 허브,LUM-H8,8port,gray,29900,2500,KRW,23,1000,https://example.invalid/store-b/O-B-200-8P

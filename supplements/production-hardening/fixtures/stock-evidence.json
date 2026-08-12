@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "mode": "fixture",
+    "generatedAt": "2026-08-10T11:00:00+09:00",
+    "notice": "All entities, titles, and links are fictional."
+  },
+  "items": [
+    {
+      "evidenceId": "E-001",
+      "symbol": "A1001",
+      "kind": "disclosure",
+      "title": "신규 공급계약 체결 공시",
+      "publishedAt": "2026-08-10T08:30:00+09:00",
+      "source": "fixture-disclosure",
+      "url": "https://example.invalid/evidence/E-001",
+      "summary": "합성 기업이 신규 공급계약 체결 사실을 공시했다는 실습용 레코드입니다.",
+      "fetchedAt": "2026-08-10T10:40:00+09:00"
+    },
+    {
+      "evidenceId": "E-002",
+      "symbol": "A1001",
+      "kind": "company_statement",
+      "title": "공급계약 관련 회사 설명자료",
+      "publishedAt": "2026-08-10T09:05:00+09:00",
+      "source": "fixture-company",
+      "url": "https://example.invalid/evidence/E-002",
+      "summary": "공시 내용을 보충하는 합성 회사 설명자료입니다.",
+      "fetchedAt": "2026-08-10T10:41:00+09:00"
+    },
+    {
+      "evidenceId": "E-003",
+      "symbol": "A1002",
+      "kind": "news",
+      "title": "임상 일정 변경 관련 회사 발표 보도",
+      "publishedAt": "2026-08-10T10:20:00+09:00",
+      "source": "fixture-news-a",
+      "url": "https://example.invalid/evidence/E-003",
+      "summary": "합성 기업의 일정 변경 발표를 전달하는 실습용 기사 레코드입니다.",
+      "fetchedAt": "2026-08-10T10:45:00+09:00"
+    },
+    {
+      "evidenceId": "E-004",
+      "symbol": "A1002",
+      "kind": "disclosure",
+      "title": "주요 일정 변경 안내 공시",
+      "publishedAt": "2026-08-10T09:50:00+09:00",
+      "source": "fixture-disclosure",
+      "url": "https://example.invalid/evidence/E-004",
+      "summary": "일정 변경 사실을 담은 합성 공시 레코드입니다.",
+      "fetchedAt": "2026-08-10T10:46:00+09:00"
+    }
+  ]
+}

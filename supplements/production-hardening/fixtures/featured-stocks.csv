@@ -1,0 +1,5 @@
+﻿date,symbol,name,close,change_pct,volume,avg_volume_20,halted,source
+2026-08-10,A1001,한빛테크,12450,7.2,2100000,700000,false,fixture
+2026-08-10,A1002,새롬바이오,8350,-6.1,1300000,500000,false,fixture
+2026-08-10,A1003,다온미디어,20100,2.4,950000,300000,false,fixture
+2026-08-10,A1004,마루로보틱스,15700,0.0,0,420000,true,fixture
